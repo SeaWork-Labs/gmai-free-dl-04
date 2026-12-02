@@ -1,0 +1,22 @@
+{
+  "slug": "gmai-free-dl-04",
+  "displayName": "GMAI-权限角色配置表速查手册",
+  "name": "gmai-free-dl-04",
+  "version": "1.0.0",
+  "description": "权限角色配置表速查手册：面向低代码与内部工具场景，产出《权限角色配置表》的配置方案与验收表：字段/流转/权限逐项列明，标注与现有系统的对接点与失败回退方式。本技能为免费技能，安装后直接使用，零费用。",
+  "pricing": {
+    "billingType": "free",
+    "pricingMode": "unified",
+    "pricePerCall": "0",
+    "currency": "CNY",
+    "amount_fen": 0
+  },
+  "author": "长沙果盟数字科技有限公司",
+  "tags": [
+    "低代码与内部工具",
+    "研发工程",
+    "权限角色配置表",
+    "免费"
+  ],
+  "license": "proprietary"
+}
